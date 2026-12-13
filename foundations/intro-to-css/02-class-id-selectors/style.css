@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+p {
+    background-color: rgb(244, 143, 177);
+    font-family: 'Verdana', 'DejaVu Sans', 'sans-serif';
+}
+
+#one {
+    color: rgb(25, 80, 190);
+    font-size: 36px;
+}
+
+.cooler {
+    font-size: 24px;
+}
+
+#another {
+    background-color: rgb(144, 210, 144);
+    font-size: 24px;
+    font-weight: 700;
+}
