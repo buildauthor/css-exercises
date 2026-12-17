@@ -4,9 +4,10 @@ body {
 }
 
 .card {
-  width: 400px;
+  max-width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 16px 8px 8px;
 }
 
 .title,
@@ -15,6 +16,27 @@ body {
   background: dodgerblue;
 }
 
+.title {
+  font-size: 1rem;
+  padding: 12px 8px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.content {
+  padding: 16px 8px;
+}
+
+.button-container {
+  margin-top: 8px;
+  text-align: center;
+  padding: 16px 16px 8px;
+}
+
 button {
   background: white;
+  display: block;
+  margin: auto;
+  padding: 12px 24px;
+  /* font: inherit; */
 }
